@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanSweep Cleaning Service</title>
+    <link href="styles.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- NavBar -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html"><h1>CleanSweep</h1></a>
+        </div>
+        
+        <img src="assets/menu-icon.png" alt="Menu Icon" class="menu-icon" id="menuToggle">
+        <nav id="mobileMenu">
+            <ul>
+                <a href="#"><li>Home</li></a>
+                <a href="#"><li>Services</li></a>
+                <a href="#"><li>Contact</li></a>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Spotless Spaces. Effortless Clean</h1>
+            <p>"We take care of the mess, so you don’t have to"</p>
+            <a href="#contact" class="cta-btn">Book a Cleaning</a>
+        </div>
+    </section>
+
+    <!-- Service Cards -->
+    <section class="services" id="services">
+        <h2 id="service-title">Our Services</h2>
+        <div class="services-content">
+            <div class="card card1">
+                <img src="assets/residential-icon.svg" alt="Residential Cleaning"/>
+                <h2>Residential Cleaning</h2>
+                <p>From kitchens to bedrooms, we’ll leave your home spotless, sanitized, and fresh.</p>
+                <ul>
+                    <li>Dusting and wiping down all surfaces in living areas and bedrooms.</li>
+                    <li>Deep kitchen cleaning (countertops, appliances, and sinks).</li>
+                    <li>Bathroom sanitation  (toilets, showers, and floors).</li>
+                </ul>
+
+                <a href="#service"><img class="advance-icon" src="assets/advance-icon.png" alt="More about service"/></a>
+            </div>
+
+            <div class="card card2">
+                <img src="assets/commercial-icon.png" alt="Commercial Cleaning"/>
+                <h2>Commercial Cleaning</h2>
+                <p>Professional cleaning tailored for offices, retail spaces, and small businesses.</p>
+                <ul>
+                    <li>Desk and workspace cleaning for a tidy office environment.</li>
+                    <li>Common area maintenance (lobbies and break rooms).</li>
+                    <li>Trash removal and floor care tailored to business needs.</li>
+                </ul>
+
+                <a href="#service"><img class="advance-icon" src="assets/advance-icon.png" alt="More about service"/></a>
+            </div>
+
+            <div class="card card3">
+                <img src="assets/deep-cleaning-icon.png" alt="Commercial Cleaning" />
+                <h2>Deep Cleaning</h2>
+                <p>A thorough top-to-bottom clean for neglected spaces or seasonal fresh starts.</p>
+                <ul>
+                    <li>Baseboard, vent, and ceiling fan cleaning for detailed care.</li>
+                    <li>Inside appliances like ovens and refrigerators thoroughly cleaned.</li>
+                    <li>Intensive bathroom and kitchen scrubbing for a fresh start.</li>
+                </ul>
+
+                <a href="#service"><img class="advance-icon" src="assets/advance-icon.png" alt="More about service"/></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Go to top">↑</button>
+
+    <!-- Why Choose Us -->
+    <section class="chooseUs">
+        <h2 id="chooseUs-title">Why Choose Us</h2>
+        <div class="chooseUs-content">
+            <div class="left">
+                <img src="images/image2.jpg" alt="Cleaner with supplies in tidy home">
+            </div>
+
+            <div class="right">
+                <ul> 
+                    <li>
+                        <img class="chooseUs-icon" src="assets/shield-icon.png" alt="Trusted Professionals" role="presentation">
+                        <div>
+                            <strong>Trusted Professionals: </strong>
+                            Our team is fully vetted and trained for dependable, respectful service.
+                        </div>
+                    </li>
+                    <li>
+                        <img class="chooseUs-icon" src="assets/leaf-icon.png" alt="Eco Friendly Products" role="presentation">
+                        <div>
+                            <strong>Eco Friendly Products: </strong>
+                            We use safe, sustainable cleaning supplies that protect your home and the planet.
+                        </div>
+                    </li>
+                
+                    <li>
+                        <img class="chooseUs-icon" src="assets/checkmark-icon.png" alt="Flexible Scheduling" role="presentation">
+                        <div>
+                            <strong>Flexible Scheduling:</strong>
+                            Book cleanings when it works for you, weekends and evenings included.
+                        </div>
+                    </li>
+                </ul>
+                <div class="right-btn">
+                    <a href="#contact" class="chooseUsBtn">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <form class="contact-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="main-name" name="name" placeholder="e.g. John Doe" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="main-email" name="email" placeholder="john@example.com" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="main-phone" name="phone" placeholder="(012)-345-6789" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+
+            <label for="address">Address</label>
+            <input type="text" id="main-address" name="address" placeholder="123 Main St" required>
+
+            <label for="city">City</label>
+            <input type="text" id="main-city" name="city" placeholder="Ex: Garden City" required>
+
+            <label for="zip">Zip Code</label>
+            <input type="text" id="main-zip" name="zip" maxlength="10" placeholder="Ex: 13327" required>
+
+            <label for="mainCleaningType">Choose a type of Cleaning service:</label>
+                <select id="cleaning-type" name="cleaning-type">
+                    <option value="Residential">Residential</option> 
+                    <option value="commercial">Commercial</option>
+                    <option value="deep-cleaning">Deep Cleaning</option>
+                </select></br>
+
+            <label for="startDate" id="mainContactStartDate">Select a date:</label>
+            <input type="date" id="main-startDate" name="startDate">
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="contact-info">
+            <h3 class="ourInfo-title">Our Contact Information</h3>
+            <ul class="ourInfo">
+                <li><strong>Company:</strong> CleanSweep</li>
+
+                <li><strong>Phone:</strong> (555) 123-4567</li>
+
+                <li><strong>Email:</strong> info@cleansweep.com</li>
+
+                <li><strong>Address:</strong> 245 Madison Avenue, New York, NY 10016</li>
+
+                <li><strong>Hours:</strong> Mon–Sat, 8:00 AM – 6:00 PM</li>
+            </ul>
+            <img src="images/image3.jpg" alt="Cleaning supplies in front of a couch">
+        </div>
+    </section>
+
+    <!-- PopUp Ad -->
+    <div id="popupAd" class="popup-container">
+        <button class="close-btn" onclick="closePopup()">X</button>
+        <a onclick="openModal()"><p>Get a Quote</p></a>
+    </div>
+
+    <!-- Modal -->
+    <div id="contactModal" class="hidden-modal">
+        <div class="modal-content">
+            <button class="modalCloseBtn" onclick="closeModal()">X</button>
+            <h3>Clients receives discount for first time service</h3>
+
+            <form id="contactAd-form" action="#" method="post">
+                <label for="name">Full Name</label>
+                <input class="modal-input" type="text" id="modal-name" name="name" placeholder="e.g. John Doe" required>
+
+                <label for="email">Email</label>
+                <input class="modal-input" type="email" id="modal-email" name="email" placeholder="john@example.com" required>
+
+                <label for="address">Address</label>
+                <input class="modal-input" type="text" id="modal-address" name="address" placeholder="123 Main St" required>
+
+                <label for="modalCleaningType">Choose a type of Cleaning service:</label>
+                <select id="cleaning-type" name="cleaning-type">
+                    <option value="Residential">Residential</option> 
+                    <option value="commercial">Commercial</option>
+                    <option value="deep-cleaning">Deep Cleaning</option>
+                </select>
+
+                <label for="startDate" id="startDate">Select a date:</label>
+                <input type="date" id="modal-startDate" name="startDate">
+
+                <label for="message">Message</label>
+                <textarea id="modal-message" name="message" rows="5" placeholder="Your message here..."></textarea>
+
+                <button id="submitBtn" type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+ 
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-column branding">
+            <h2 class="logo">CleanSweep</h2>
+            <p class="tagline">Spotless spaces, every time.</p>
+        
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><img src="assets/facebook-icon.svg" alt="Facebook"></a>
+                <a href="#" aria-label="Instagram"><img src="assets/instagram-icon.svg" alt="Instagram"></a>
+                <a href="#" aria-label="LinkedIn"><img src="assets/linkedin-icon.svg" alt="LinkedIn"></a>
+            </div>
+        </div>
+
+        <div class="footer-column links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column other">
+            <h3>Other</h3>
+            <ul>
+                <li><a href="#" target="_blank" rel="noopener">Terms of Use</a></li>
+                <li><a href="#" target="_blank" rel="noopener">Privacy Policy</a></li>
+                <li><a href="#" target="_blank" rel="noopener">Disclaimer</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 CleanSweep. All rights reserved.</p>
+    </div>
+</footer>
+</html>
